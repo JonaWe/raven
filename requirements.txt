@@ -1,0 +1,11 @@
+python-dotenv
+openai
+ipykernel
+jupyterlab
+matplotlib
+numpy
+pandas
+seaborn
+networkx
+scipy
+scikit-learn
